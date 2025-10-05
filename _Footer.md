@@ -1,2 +1,2 @@
-_Creado pr Código Crítico Creado || DERECHOS RESERVADOS_
+_Creado pr Código Crítico || DERECHOS RESERVADOS_
 
